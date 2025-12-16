@@ -3,7 +3,7 @@ using System.Collections.Generic;
 
 namespace OnlineStore
 {
-    public class Laptop : PortableDevice
+    public class Laptop : PortableDevice, ISe llable
     {
         public int Ram { get; set; }
         public int Storage { get; set; }
@@ -83,6 +83,11 @@ namespace OnlineStore
         public override int GetHashCode()
         {
             return (Brand + Model).GetHashCode();
+        }
+
+        public void Sell(int quantity)
+        {
+            Console.WriteLine($"Продано {quantity} единиц {Brand} {Model}");
         }
     }
 }
