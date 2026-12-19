@@ -4,8 +4,14 @@ using System.Collections.Generic;
 
 namespace OnlineStore
 {
+    /// <summary>
+    /// Головний клас консольного додатка «Інтернет-магазин пристроїв».
+    /// </summary>
     internal class Program
     {
+        /// <summary>
+        /// Точка входу: показує список пристроїв і дає обрати пристрій для керування.
+        /// </summary>
         static void Main()
         {
             Console.OutputEncoding = Encoding.UTF8;
@@ -53,6 +59,10 @@ namespace OnlineStore
             Console.WriteLine("Программа завершена.");
         }
 
+        /// <summary>
+        /// Показує меню дій для вибраного пристрою (увімкнути, вимкнути, підключити, зарядити).
+        /// </summary>
+        /// <param name="device">Пристрій, яким керує користувач.</param>
         static void ShowDeviceMenu(PortableDevice device)
         {
             bool back = false;

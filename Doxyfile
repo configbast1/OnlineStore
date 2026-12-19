@@ -1,0 +1,16 @@
+PROJECT_NAME           = "OnlineStore"
+PROJECT_BRIEF          = "Інтернет-магазин пристроїв"
+OUTPUT_DIRECTORY       = docs
+OUTPUT_LANGUAGE        = Ukrainian
+INPUT                  = .
+FILE_PATTERNS          = *.cs
+EXCLUDE_PATTERNS       = */obj/* */bin/* */.vs/*
+RECURSIVE              = YES
+EXTRACT_ALL            = YES
+OPTIMIZE_OUTPUT_JAVA   = YES
+GENERATE_HTML          = YES
+HTML_OUTPUT            = html
+GENERATE_LATEX         = NO
+HAVE_DOT               = NO
+JAVADOC_AUTOBRIEF      = YES
+QUIET                  = YES
